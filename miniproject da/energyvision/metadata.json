@@ -1,0 +1,9 @@
+{
+  "name": "EnergyVision",
+  "description": "A responsive global energy consumption visualization dashboard with interactive charts, filters, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "data_visualization",
+    "interactive_dashboard"
+  ]
+}
